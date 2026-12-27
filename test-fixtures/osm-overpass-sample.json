@@ -1,0 +1,36 @@
+{
+  "version": 0.6,
+  "generator": "fixture",
+  "elements": [
+    { "type": "node", "id": 1001, "lat": 35.6810, "lon": 139.7660 },
+    { "type": "node", "id": 1002, "lat": 35.6810, "lon": 139.7670 },
+    { "type": "node", "id": 1003, "lat": 35.6810, "lon": 139.7680 },
+    { "type": "node", "id": 1004, "lat": 35.6805, "lon": 139.7670 },
+    { "type": "node", "id": 1005, "lat": 35.6815, "lon": 139.7670 },
+    {
+      "type": "way",
+      "id": 2001,
+      "nodes": [1001, 1002, 1003],
+      "tags": { "highway": "secondary", "name": "テスト大通り", "lanes": "2" }
+    },
+    {
+      "type": "way",
+      "id": 2002,
+      "nodes": [1004, 1002, 1005],
+      "tags": { "highway": "residential", "name": "テスト横丁" }
+    },
+    {
+      "type": "way",
+      "id": 2003,
+      "nodes": [1001, 1004],
+      "tags": { "highway": "footway", "name": "歩道" }
+    },
+    { "type": "node", "id": 1006, "lat": 35.6810, "lon": 139.76601 },
+    {
+      "type": "way",
+      "id": 2004,
+      "nodes": [1001, 1006],
+      "tags": { "highway": "service" }
+    }
+  ]
+}
